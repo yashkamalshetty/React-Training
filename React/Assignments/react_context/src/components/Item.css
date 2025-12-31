@@ -1,0 +1,45 @@
+.items div {
+  max-width: 500px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border: 5px solid white;
+  background-color: cadetblue;
+}
+
+.items h4 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.items p {
+  margin: 0 0 15px;
+  font-size: 16px;
+  align-items: center;
+}
+
+.items button {
+  font-size: 16px;
+  background-color: #7d665d;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  height: 30px;
+  align-items: center;
+}
+
+.items button:hover {
+  background-color: #977b72;
+}
+
+h3, p{
+    text-align: center;
+    font-size: 22px;
+}
+

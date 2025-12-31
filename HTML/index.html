@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Sets character encoding to UTF-8 -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Ensures responsive design on all devices -->
+
+  <meta name="description" content="Sample HTML5 Page" />
+  <!-- Helps with SEO -->
+
+  <title>HTML5 Sample Page</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    .highlight {
+      color: crimson;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Welcome to My HTML5 Page</h1>
+
+  <p>This is a simple paragraph of text.</p>
+
+  <p>Here is a <strong>bold</strong> word and an <em>emphasized</em> word.</p>
+
+  <p>Use the <span class="highlight">highlighted</span> span to style part of a sentence.</p>
+
+  <hr />
+
+  <h2>My Favorite Websites</h2>
+  <ul>
+    <li><a href="https://www.google.com" target="_blank">Google</a></li>
+    <li><a href="https://www.github.com" target="_blank">GitHub</a></li>
+  </ul>
+
+  <h2>Steps to Bake a Cake</h2>
+  <ol>
+    <li>Preheat the oven.</li>
+    <li>Mix the ingredients.</li>
+    <li>Bake the cake.</li>
+  </ol>
+
+  <h2>My Profile Image</h2>
+  <img src="https://via.placeholder.com/150" alt="Profile" />
+
+  <br /><br />
+
+  <h2>Contact Form</h2>
+  <form action="/submit" method="post">
+
+    <fieldset>
+      <legend>Personal Info</legend>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required /><br /><br />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" /><br /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="4" cols="30"></textarea><br /><br />
+    </fieldset>
+
+    <label for="gender">Gender:</label>
+    <select id="gender" name="gender">
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select><br /><br />
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <hr />
+
+  <h2>Simple Table</h2>
+  <table border="1">
+    <caption>Student Grades</caption>
+
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Alice</td>
+        <td>90</td>
+      </tr>
+      <tr>
+        <td>Bob</td>
+        <td>85</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td colspan="2">End of Table</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>

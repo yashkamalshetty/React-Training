@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing Table</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f9f9f9;
+      padding: 40px;
+    }
+
+    .pricing-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .plan {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .plan h2 {
+      margin-bottom: 10px;
+    }
+
+    .plan ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .plan ul li {
+      margin: 10px 0;
+    }
+
+    .plan .price {
+      font-size: 1.5em;
+      margin: 15px 0;
+    }
+
+    .plan button {
+      padding: 10px 15px;
+      background: #2575fc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="pricing-container">
+  <div class="plan">
+    <h2>Basic</h2>
+    <p class="price">$10/mo</p>
+    <ul>
+      <li>1 User</li>
+      <li>Basic Support</li>
+      <li>10 Projects</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+  <div class="plan">
+    <h2>Pro</h2>
+    <p class="price">$30/mo</p>
+    <ul>
+      <li>10 Users</li>
+      <li>Priority Support</li>
+      <li>Unlimited Projects</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+  <div class="plan">
+    <h2>Enterprise</h2>
+    <p class="price">$100/mo</p>
+    <ul>
+      <li>Unlimited Users</li>
+      <li>Dedicated Manager</li>
+      <li>Custom Solutions</li>
+    </ul>
+    <button>Choose Plan</button>
+  </div>
+</div>
+
+</body>
+</html>
